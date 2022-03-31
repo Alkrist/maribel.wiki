@@ -1,1 +1,1 @@
-Welcome to the maribel wiki!
+Go to another page.
