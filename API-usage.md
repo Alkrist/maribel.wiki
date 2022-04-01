@@ -21,3 +21,21 @@ public class MyListener implements Listener{
      }
 }
 ```
+
+## To make a new Event,
+we have to make a class, that extends **Event** and create a handler list inside. The class have to contain 2 very similar methods,
+```
+public class MyEvent extends Event{
+        private static final HandlerList handlers = new HandlerList();
+	
+	@Override
+	public HandlerList getHandlers() {
+		return handlers; 
+	}
+
+	public static HandlerList getHandlerList() {
+		return handlers;
+	}
+}
+```
+Later on, the event can be fired from basically anywhere using
