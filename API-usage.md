@@ -38,4 +38,4 @@ public class MyEvent extends Event{
 	}
 }
 ```
-Later on, the event can be fired from basically anywhere using
+#Game Objects
