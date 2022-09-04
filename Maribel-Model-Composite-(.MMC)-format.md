@@ -40,51 +40,52 @@ Indices of the vertices. (order in which vertices are being rendered). Doesn't g
 
 #Example of.MMC model
 
-
-_nm cube_
-_o part_
-_sd 1_
-_rf 1_
-_tx cube_
-_tr 0_
-_mt metal_
-_vc_
-_-0.5 0.5 -0.5_
-_-0.5 -0.5 -0.5_
-_... (saving space, here goes the rest of vertices)_
-_0.5 -0.5 0.5_
-_vt_
-_0 0_
-_0 1_
-_... (saving space, here goes the rest of vertices)_
-_1 0_
-_vn_
-_0 1 3_
-_3 1 2_
-_... (saving space, here goes the rest of vertices)_
-_23 21 22_
-_in_
-_0 1 3_
-_3 1 2_
-_... (saving space, here goes the rest of vertices)_
-_23 21 22_
-_o plane_
-_sd 0.5_
-_rf 0.5_
-_tx window_
-_tr 1_
-_mt glass_
-_vc_
-_-2.5 -2.5 2.5_
-_2.5 -2.5 2.5_
-_-2.5 -2.5 -2.5_
-_2.5 2.5 2.5_
-_vt_
-_0 0 _
-_1 0_
-_1 1_
-_0 1_
-_vn_
-_0 1 0_
-_in_
-_1 1 1 2 2 1 4 3 1 3 4 1_
+```
+nm cube
+o part
+sd 1
+rf 1
+tx cube
+tr 0
+mt metal
+vc
+-0.5 0.5 -0.5
+-0.5 -0.5 -0.5
+... (saving space, here goes the rest of vertices)
+0.5 -0.5 0.5
+vt
+0 0
+0 1
+... (saving space, here goes the rest of vertices)
+1 0
+vn
+0 1 3
+3 1 2
+... (saving space, here goes the rest of vertices)
+23 21 22
+in
+0 1 3
+3 1 2
+... (saving space, here goes the rest of vertices)
+3 21 22
+o plane
+sd 0.5
+rf 0.5
+tx window
+tr 1
+mt glass
+vc
+-2.5 -2.5 2.5
+2.5 -2.5 2.5
+-2.5 -2.5 -2.5
+2.5 2.5 2.5
+vt
+0 0 
+1 0
+1 1
+0 1
+vn
+0 1 0
+in
+1 1 1 2 2 1 4 3 1 3 4 1
+```
