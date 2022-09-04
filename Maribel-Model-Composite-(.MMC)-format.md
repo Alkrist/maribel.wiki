@@ -1,4 +1,11 @@
 This format is the simpler representation of .OBJ file format without unused values.
+
+#Structure
+The Model Composite can be represented as a 1 level tree, which root can have N nodes, but nodes don't have child nodes.
+"Root" here is a model container,that has only its name (model name) and a list of nodes.
+"Node" can be thought as .OBJ file with stripped down functionality, that has All the values including material properties.
+For example, a basic tree model (tree, I mean plant) will have name 'tree' and 2 child nodes: 'trunk' and 'leaves' Trunk will have material WOOD and itsown properties,texture and mesh, leaves will have their own.
+
 The format has 2 goals to accomplish:
 1. Make a composite model with multiple textures mapped to it. Basically, .OBJ file format can have only 1 texture per object, when .MMC format can have multiple so-called "parts" with multiple textures attached to them: each "part" represents a single .OBJ file.
 
@@ -39,6 +46,7 @@ Normal vertex positions. Amount should equal to the amount of polygons. Can be s
 Indices of the vertices. (order in which vertices are being rendered). Doesn't group because vertices can have multiple indices. Integer.
 
 #Example of.MMC model
+This is just a metal cube with a glass panel inside (stupid, eh?)
 
 ```
 nm cube
@@ -89,3 +97,12 @@ vn
 in
 1 1 1 2 2 1 4 3 1 3 4 1
 ```
+
+#MMC API in Maribel
+For this format we have 2 classes:
+1. ModelComposite
+2. MCPart
+
+##ModelComposite
+This is "Root". It has a String name and a map of nodes, mapped by their names (hence, the node names must be unique).
+Also it has several methods how to build a Model Composite:
