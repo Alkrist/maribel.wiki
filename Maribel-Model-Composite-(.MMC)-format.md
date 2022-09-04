@@ -45,7 +45,7 @@ Normal vertex positions. Amount should equal to the amount of polygons. Can be s
 ## in (indices)
 Indices of the vertices. (order in which vertices are being rendered). Doesn't group because vertices can have multiple indices. Integer.
 
-# Example of.MMC model
+# Example of .MMC model
 This is just a metal cube with a glass panel inside (stupid, eh?)
 
 ```
@@ -143,4 +143,18 @@ Adds a new node or replaces the existing one.
 _removeNode(String name)_
 Removes a node by its name.
 
+## MCPart
+This is "Node". Has different values:
+1. name [string]
+2. material [string]
+3. shine damper [float]
+4. reflectivity [float]
+5. transparency [boolean]
+6. mesh [Mesh]
+7. texture [Texture]
 
+Mesh and texture are different objects that can be either a part of .OBJ model or .MMC model, hence they aren't discussed on this page. It'll be said only that they contain mesh object and a texture to map on this object. ( o b v i o u s l y )
+Has getters and setters for these parameters.
+
+## TODO
+Need to add the ability to modify separate nodes, move them and rotate, so it's possible to make animations.
