@@ -40,7 +40,7 @@ Indices of the vertices. (order in which vertices are being rendered). Doesn't g
 
 #Example of.MMC model
 
-``
+`
 nm cube
 o part
 sd 1
@@ -88,4 +88,4 @@ vn
 0 1 0
 in
 1 1 1 2 2 1 4 3 1 3 4 1
-``
+`
