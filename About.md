@@ -27,7 +27,7 @@ Bridge can be either **Local** or **Remote**.
 
 When the game starts, both sides initialize their bridges and start to share data: **Client** sends input data that is processed on Server, **Server** sends world updates which are used for rendering on Client.
 
-### Technology Stack
+# Technology Stack
 * Java 11
 * Maven
 * JUnit 5 (testing)
