@@ -31,6 +31,6 @@ When the game starts, both sides initialize their bridges and start to share dat
 * Java 11
 * Maven
 * JUnit 5 (testing)
-* JSON ver. 20210307
+* JSON build 20210307
 * LWJGL 3.1
 * OpenGL 4.3.0
