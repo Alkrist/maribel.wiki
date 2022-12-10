@@ -1,4 +1,4 @@
-# Technology used:
+### Technology used:
 * Java 11
 * Maven
 * Junit 4 (testing)
